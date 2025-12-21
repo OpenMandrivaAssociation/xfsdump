@@ -7,6 +7,11 @@ Group:		System/Kernel and hardware
 URL:		https://oss.sgi.com/projects/xfs/
 Source0:	https://kernel.org/pub/linux/utils/fs/xfs/xfsdump/%{name}-%{version}.tar.xz
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	libtool
 BuildRequires:	attr-devel
 BuildRequires:	gettext-devel
