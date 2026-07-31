@@ -1,6 +1,6 @@
 Summary:	Administrative utilities for the XFS filesystem
 Name:		xfsdump
-Version:	3.2.0
+Version:	3.3.0
 Release:	1
 License:	GPLv2
 Group:		System/Kernel and hardware
