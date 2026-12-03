@@ -1,10 +1,10 @@
 Summary:	Administrative utilities for the XFS filesystem
 Name:		xfsdump
 Version:	3.3.0
-Release:	1
+Release:	2
 License:	GPLv2
 Group:		System/Kernel and hardware
-URL:		https://oss.sgi.com/projects/xfs/
+URL:		https://xfs.org/index.php/Getting_the_latest_source_code
 Source0:	https://kernel.org/pub/linux/utils/fs/xfs/xfsdump/%{name}-%{version}.tar.xz
 
 BuildRequires:	autoconf
